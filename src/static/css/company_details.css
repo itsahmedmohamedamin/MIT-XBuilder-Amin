@@ -1,0 +1,92 @@
+/* main */
+main .main-content .left-content{
+    background-color: #f0f0f0;
+    padding: 2rem 2rem 3rem 3rem;
+}
+main .main-content .left-content .main-content-headline img {
+    width: 10%;
+    border-radius: 4px;
+}
+main .main-content .left-content .main-content-headline h4 {
+    padding-left: 2rem;
+    font-weight: 400;
+    
+}
+main .main-content .left-content [class*="main-content"]:not([class*="main-content-headline"]) h4 {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+
+main .main-content .left-content input {
+    border: 1.5px solid black;
+    border-radius: 3px;
+}
+main .main-content .left-content input:focus{
+    outline: none;
+    box-shadow: none;
+}
+main .main-content .left-content .col-12 {
+    padding-left: 0;
+}
+main .main-content .left-content .main-content-info-location .col-6,
+main .main-content .left-content .main-content-size-status .col-6{
+    padding-left: 0;
+}
+main .main-content .left-content button {
+    border-radius: 10px;
+    background: white;
+    font-weight: bold;
+    padding: 5px 40px;
+}
+main .main-content .upper {
+    background-color: #f0f0f0;
+    padding: 2rem 2rem 1rem 3rem;
+}
+main .main-content .upper .row {
+    align-items: center;
+
+}
+main .main-content .upper img {
+    width: 50%;
+    border: 1.2px solid black;
+    border-radius: 3px;
+}
+main .main-content .upper p {
+    margin-bottom: 0;
+}
+main .main-content .upper a {
+    text-decoration: none;
+    color: #7f7f7f;
+}
+main .main-content .lower {
+    background: white;
+    padding: 2rem 2rem 3rem 3rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+main .main-content .lower img {
+    border: 1px solid black;
+    width: 50%;
+}
+main .main-content .lower p {
+    margin-bottom: 0;
+    font-size: 20px;
+    font-weight: 400;
+}
+main .main-content .lower a {
+    text-decoration: none;
+    color: black;
+}
+main .main-content .lower .BM , .A, .CF {
+    align-items: center;
+}
+main .main-content .lower .button .col-12 {
+    justify-content: center;
+    display: flex;
+    font-size: 15px;
+}
+main .main-content .lower .button .col-12 button {
+    border-radius: 3px;
+    background: white;
+    padding: 5px 40px;
+}

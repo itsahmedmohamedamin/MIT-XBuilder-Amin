@@ -1,0 +1,266 @@
+/* Main Layout - (existing styles from) */
+.main-content {
+    margin-left: 240px;
+    /* Adjust based on sidebar width */
+    padding: 20px;
+}
+
+.form-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.sustainable-form {
+    border-radius: 10px;
+}
+
+.sustainable-form .form-group {
+    margin: 0 10px;
+    /* existing margin */
+}
+
+.sustainable-form .url-box .box {
+    background-color: #7a7979;
+    /* */
+    color: white;
+    /* */
+    padding: 20px;
+    /* */
+    text-align: center;
+    /* */
+    border-radius: 0px;
+    /* */
+    width: 100%;
+    /* */
+    display: flex;
+    /* */
+    height: 11rem;
+    /* */
+    flex-wrap: wrap;
+    /* */
+    flex-direction: column;
+    /* Added for vertical alignment */
+    justify-content: center;
+    /* Added for vertical alignment */
+    align-items: center;
+    /* Added for horizontal centering of items in flex column */
+}
+
+.sustainable-form .url-box .box h3 {
+    margin-bottom: 20px;
+    /* */
+    font-size: 22px;
+    /* */
+    width: 100%;
+    /* Ensure h3 takes full width for text-center */
+}
+
+.sustainable-form .url-box .box .url-input {
+    background-color: white;
+    /* */
+    color: black;
+    /* */
+    border: 1px solid black;
+    /* */
+    border-radius: 0px;
+    /* */
+    padding: 10px;
+    /* Adjusted padding */
+    /* width: 100%; /* - Handled by style attr in HTML or can be set here e.g. width: 80% */
+    box-sizing: border-box;
+    /* */
+}
+
+.sustainable-form .url-box .box .url-input::placeholder {
+    color: #201f20;
+    /* */
+    opacity: 1;
+    /* */
+}
+
+.sustainable-form .pitch-deck .box {
+    background-color: #7a7979;
+    /* */
+    color: white;
+    /* */
+    padding: 20px;
+    /* */
+    text-align: center;
+    /* */
+    border-radius: 0px;
+    /* */
+    width: 100%;
+    /* */
+    height: 11rem;
+    /* */
+    display: flex;
+    /* */
+    flex-wrap: wrap;
+    /* */
+    flex-direction: column;
+    /* Added for vertical alignment */
+    justify-content: center;
+    /* Added for vertical alignment */
+    align-items: center;
+    /* Added for horizontal centering of items in flex column */
+}
+
+.file-name {
+    margin-top: 10px;
+    font-size: 14px;
+    color: white;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    word-wrap: break-word;
+    display: block;
+    box-sizing: border-box;
+}
+
+.sustainable-form .pitch-deck .box h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    width: 100%;
+}
+
+.sustainable-form .pitch-deck .box .btn-upload {
+    background-color: white;
+    /* */
+    color: black;
+    /* */
+    border: 1px solid black;
+    /* btn-run-analysis*/
+    border-radius: 0px;
+    /* */
+    padding: 10px 20px;
+    /* */
+    box-shadow: none;
+    /* */
+    cursor: pointer;
+    /* */
+    /* width: 100%; /* - Removed to allow button to size to content or be styled with mx-auto */
+    outline: none;
+    /* */
+    height: auto;
+    /* Adjusted from fixed height */
+    min-width: 120px;
+    /* Example: ensure a minimum width */
+}
+
+/* Styles for the OR separator */
+.or-separator-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    /* Darker color for better visibility */
+    text-align: center;
+}
+
+.btn-run-analysis {
+    padding: 1rem 7rem;
+    border: 2px solid black;
+    background: black;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* for positioning spinner */
+}
+
+.btn-run-analysis,
+.btn-run-analysis:hover,
+.btn-run-analysis:focus,
+.btn-run-analysis:active,
+.btn-run-analysis:visited,
+.btn-run-analysis:focus-visible {
+    background-color: black !important;
+    border-color: black !important;
+    color: white !important;
+    box-shadow: none !important;
+}
+
+
+.button-loader {
+    position: absolute;
+    right: 1.5rem;
+    /* Adjust spacing from right edge */
+    visibility: hidden;
+}
+
+
+/* Ensure file name display in pitch deck box is legible and centered */
+.pitch-deck .box .file-name {
+    word-wrap: break-word;
+    /* */
+    white-space: pre-wrap;
+    /* */
+    max-width: 90%;
+    /* Adjust to prevent overflow with padding */
+    overflow-wrap: break-word;
+    /* */
+    text-align: center;
+    /* Ensure text is centered */
+    margin: 10px auto 0 auto;
+    /* Center block and add top margin */
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    /* light neutral background */
+    border: 2px solid black;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    font-family: inherit;
+}
+
+.modal-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.modal-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+
+.modal-body {
+    font-size: 16px;
+    color: #333;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.modal-footer {
+    border-top: none;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Buttons inside the modal */
+#choiceModal .btn-primary,
+#choiceModal .btn-secondary {
+    border: 2px solid black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 0;
+}
+
+#choiceModal .btn-primary {
+    background-color: black;
+    color: white;
+}
+
+#choiceModal .btn-secondary {
+    background-color: white;
+    color: black;
+}

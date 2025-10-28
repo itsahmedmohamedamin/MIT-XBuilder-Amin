@@ -1,0 +1,129 @@
+{% extends 'base.html' %}
+{% block title %}
+  Business Model Canvas
+{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/business_model_canvas.css') }}" />
+{% endblock %}
+{% block content %}
+  <div class="row">
+    <div class="container">
+      <h2 id="headline" style="font-weight: 500; margin-bottom: 30px">Business Model Canvas</h2>
+      <p style="font-size: 15px; color: #666; margin-bottom: 40px;">The Business Model Canvas is a strategic management template for developing new or documenting existing business models. It provides a visual chart with elements describing a firm's value proposition, infrastructure, customers, and finances.</p>
+    </div>
+  </div>
+
+  <div class="canvas-container">
+    <div class="canvas-grid">
+      <!-- Row 1 -->
+      <div class="canvas-section key-partners">
+        <div class="section-header">
+          <h4>Key Partners</h4>
+        </div>
+        <div class="section-content">
+          <ul id="key-partners-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+      <div class="canvas-section key-activities">
+        <div class="section-header">
+          <h4>Key Activities</h4>
+        </div>
+        <div class="section-content">
+          <ul id="key-activities-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+      <div class="canvas-section value-propositions">
+        <div class="section-header">
+          <h4>Value Propositions</h4>
+        </div>
+        <div class="section-content">
+          <ul id="value-propositions-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="canvas-section key-resources">
+        <div class="section-header">
+          <h4>Key Resources</h4>
+        </div>
+        <div class="section-content">
+          <ul id="key-resources-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+      <div class="canvas-section customer-relationships">
+        <div class="section-header">
+          <h4>Customer Relationships</h4>
+        </div>
+        <div class="section-content">
+          <ul id="customer-relationships-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+      <div class="canvas-section channels">
+        <div class="section-header">
+          <h4>Channels</h4>
+        </div>
+        <div class="section-content">
+          <ul id="channels-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="canvas-section customer-segments">
+        <div class="section-header">
+          <h4>Customer Segments</h4>
+        </div>
+        <div class="section-content">
+          <ul id="customer-segments-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+      <div class="canvas-section cost-structure">
+        <div class="section-header">
+          <h4>Cost Structure</h4>
+        </div>
+        <div class="section-content">
+          <ul id="cost-structure-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+      <div class="canvas-section revenue-streams">
+        <div class="section-header">
+          <h4>Revenue Streams</h4>
+        </div>
+        <div class="section-content">
+          <ul id="revenue-streams-list" class="canvas-list">
+            <li>Loading...</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Buttons -->
+  <div class="export-container text-center">
+    <button class="btn btn-primary btn-lg" onclick="exportAsTxt()"><i class="fas fa-file-alt"></i> Export as TXT</button>
+    <button class="btn btn-primary btn-lg" onclick="exportAsPdf()"><i class="fas fa-file-pdf"></i> Export as PDF</button>
+  </div>
+
+  <!-- Floating Explanation Box -->
+  <div id="floating-explanation" class="floating-explanation"></div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="{{ url_for('static', filename='js/business_model_canvas.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,960 @@
+/* Main Layout */
+.active {
+    background-color: black !important;
+    color: white !important;
+}
+
+button:focus {
+    outline: none !important;
+}
+
+main .page-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+main .btn-group-container {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #DEDEDE;
+    margin-bottom: 30px;
+}
+
+main .btn-group {
+    gap: 10px;
+}
+
+main .btn-group button {
+    background-color: white;
+    color: black;
+    border-radius: 2px;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 1px;
+}
+
+main .dropdown-group {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+main .dropdown-group .form-select {
+    width: auto;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+main .model-selector {
+    border-radius: 10px;
+}
+
+main .model-selector .selector-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+main .model-selector .selector-content h5 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+main .model-selector .selector-content p {
+    font-size: 14px;
+    color: #030303;
+}
+
+main .model-selector .model-status {
+    display: flex;
+    align-items: center;
+}
+
+main .model-selector .model-status .all {
+    color: black;
+    font-weight: bold;
+}
+
+main .model-selector .model-status .status-indicator {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+main .model-selector .model-status .viewAll {
+    background-color: white;
+    color: black;
+    border-radius: 2px;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 1px;
+}
+
+main .second-row {
+    border-bottom: 1px solid #DEDEDE;
+    padding-bottom: 20px;
+}
+
+main .second-row .gap-2 {
+    gap: 10px;
+}
+
+main .second-row .industry,
+main .second-row .upload {
+    border: 1px solid black;
+    padding-right: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    box-shadow: none;
+    border-radius: 1px;
+}
+
+main .second-row .selectNew {
+    box-shadow: none;
+    outline: none;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 1px;
+    color: black;
+    padding: 5px 20px;
+}
+
+main .selector-content .model-status .ml-4 {
+    margin-left: 1rem;
+}
+
+main .archetype-categories {
+    display: none;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+
+main .archetype-item {
+    text-align: center;
+    flex: 0 1 calc(25% - 10px);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .archetype-item .archetype-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+main .archetype-item .archetype-label .archetype-number {
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+}
+
+main .archetype-item .archetype-item-inner {
+    background-color: white;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    width: 90%;
+    cursor: pointer;
+    height: 100%;
+    box-shadow: 0 2px 5px rgb(0 0 0 / 10%);
+    border-radius: 1px;
+}
+
+main .archetype-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+main .button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+main .button .btn-black {
+    background-color: #030303;
+    color: white;
+    border: none;
+    border-radius: 0px;
+    height: 4rem;
+    width: 4rem;
+    box-shadow: none;
+    outline: none;
+}
+
+/* Slider */
+main #splide1 .splide__slide {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main .splide {
+    width: 100%;
+    /* margin: 0 auto; */
+    display: none;
+}
+
+main .splide .splide__arrow {
+    background: none !important;
+}
+
+main .splide .grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+main .splide .grid-item {
+    width: 100%;
+    /* padding-top: 100%;  */
+    position: relative;
+    cursor: pointer;
+}
+
+main .splide .grid-item .image-container {
+    height: 75%;
+}
+
+main .splide .grid-item .text-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px 2px 5px;
+    background-color: white;
+}
+
+main .splide .grid-item .text-container .title {
+    color: #2bc4f4;
+    font-weight: 600;
+    font-size: 12px;
+
+}
+
+main .splide .grid-item .text-container .number {
+    color: #ccccd3;
+    font-size: 12px;
+}
+
+main .splide .grid-item img {
+    /* position: absolute; */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+main .splide .splide__arrow--prev {
+    display: none;
+}
+
+main .splide .splide__arrow--next {
+    right: -2em;
+}
+
+main .splide .splide__arrow:focus {
+    outline: none;
+}
+
+main .details-section .linked-details .linked-details-content>div {
+    border: 3px solid #2bc4f4;
+    display: none;
+    /* Hide all direct child <div> elements */
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 0;
+}
+
+main .details-section>[class^="selected-model-"] {
+    display: none;
+}
+
+.Show {
+    display: block !important;
+}
+
+main .details-section .image-container img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+main .details-section .industries {
+    border-radius: 10px;
+}
+
+main .details-section .industries .industries-image-container img {
+    width: 100%;
+}
+
+main .details-section .industries .headline h4 {
+    padding: 10px 10px 4px 0;
+    font-size: 16px;
+}
+
+main .details-section .details .container-text {
+    background-color: white;
+    border-radius: 10px;
+    padding: 3px;
+}
+
+main .details-section .details .headline {
+    display: flex;
+    justify-content: space-between;
+}
+
+main .details-section .linked-details .links div {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px 4px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+main .details-section .linked-details {
+    border-radius: 10px;
+    height: 100%;
+    padding-bottom: 10px;
+}
+
+main .details-section .linked-details .links div h4 {
+    font-size: 15px;
+}
+
+main .details-section .linked-details .links div i {
+    padding-top: 2px;
+}
+
+.active-link {
+    background-color: #2bc4f4;
+}
+
+main .details-section .linked-details .linked-details-content {
+    padding: 9px;
+}
+
+main .details-section .linked-details .linked-details-content h4 {
+    font-size: 14px;
+}
+
+main .details-section .last-details .first-row {
+    padding: 4px 10px 4px 10px;
+    border-radius: 10px;
+}
+
+main .details-section .last-details .first-row h4 {
+    font-size: 16px;
+    color: #44494b;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #dedede;
+}
+
+.theflex {
+    display: flex;
+    justify-content: space-between;
+}
+
+main .efficiency-section,
+main .waste-value-section,
+main .substitution-section,
+main .stewardship-section,
+main .functionally-section,
+main .sufficiency-section,
+main .repurpose-section,
+main .scalability-section {
+    display: none;
+}
+
+main .efficiency-section .efficiency-business-models {
+    display: flex;
+}
+
+main .efficiency-section .efficiency-business-models .business-models-list {
+    padding-left: 15px;
+}
+
+main .efficiency-section .efficiency-business-models .business-models-list .business-model,
+main .waste-value-section .waste-value-business-models .business-models-list .business-model,
+main .substitution-section .substitution-business-models .business-models-list .business-model,
+main .functionally-section .functionally-business-models .business-models-list .business-model,
+main .stewardship-section .stewardship-business-models .business-models-list .business-model,
+main .sufficiency-section .sufficiency-business-models .business-models-list .business-model,
+main .repurpose-section .repurpose-business-models .business-models-list .business-model,
+main .scalability-section .scalability-business-models .business-models-list .business-model {
+    background: white;
+    padding: 10px 0px 10px 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    box-shadow: grey;
+    box-shadow: 1px 1px #dbdbdb;
+}
+
+main .efficiency-section .efficiency-companies .companies-list .company-logo img,
+.archetype-companies img {
+    width: 75%;
+    border-radius: 10px;
+}
+
+.splide__list {
+    padding-left: 0 !important;
+    list-style: none;
+}
+
+#splide1 {
+    margin-left: 7px
+}
+
+/* Styles for the Harvard Models Section and its components */
+
+/* Ensure the main Harvard section is hidden by default and uses flex for layout */
+main .harvard-models-section {
+    display: none;
+    /* Initially hide this section */
+}
+
+/* Style for the grid of Harvard icons */
+main .harvard-categories {
+    display: grid;
+    /* Changed to CSS Grid for precise column control */
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 equal columns for desktop */
+    gap: 15px;
+    /* Spacing between icon items */
+    /* Remove d-flex as it's no longer needed with grid */
+}
+
+/* Responsive adjustments for the Harvard categories grid */
+@media (max-width: 992px) {
+
+    /* Tablets and smaller laptops */
+    main .harvard-categories {
+        grid-template-columns: repeat(3, 1fr);
+        /* 3 columns */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Smaller tablets and large phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(1, 1fr);
+        /* 1 column for very small screens */
+    }
+}
+
+
+/* Styles for the Harvard Models Section and its components */
+
+/* Ensure the main Harvard section is hidden by default and uses flex for layout */
+main .harvard-models-section {
+    display: none;
+    /* Initially hide this section */
+}
+
+/* Style for the grid of Harvard icons */
+main .harvard-categories {
+    display: grid;
+    /* Changed to CSS Grid for precise column control */
+    /* Use auto-fit to dynamically create columns based on available space and minmax */
+    /* The min size should be slightly larger than the content (80px image + padding/border) */
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    /* Min 100px, flexible grow */
+    gap: 15px;
+    /* Spacing between icon items */
+    justify-items: center;
+    /* Center items within their grid cells */
+    /* Removed redundant d-flex, flex-wrap from HTML as grid handles layout */
+}
+
+/* Responsive adjustments for the Harvard categories grid */
+@media (max-width: 992px) {
+
+    /* Tablets and smaller laptops */
+    main .harvard-categories {
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        /* Adjust min for smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Smaller tablets and large phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+        /* Adjust min further */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns on small phones for better fit */
+    }
+}
+
+
+/* Styles for the Harvard Models Section and its components */
+
+/* Ensure the main Harvard section is hidden by default and uses flex for layout */
+main .harvard-models-section {
+    display: none;
+    /* Initially hide this section */
+}
+
+/* Style for the grid of Harvard icons */
+main .harvard-categories {
+    display: grid;
+    /* Changed to CSS Grid for precise column control */
+    /* Use auto-fit to dynamically create columns. Each column will be at least 110px wide,
+       and then flexible (1fr) to distribute remaining space.
+       110px accounts for the 100px .harvard-item width + its padding/border/margin. */
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+    /* Spacing between icon items */
+    justify-items: center;
+    /* Center items within their grid cells */
+}
+
+/* Responsive adjustments for the Harvard categories grid */
+@media (max-width: 992px) {
+
+    /* Tablets and smaller laptops */
+    main .harvard-categories {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        /* Adjust min for smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Smaller tablets and large phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        /* Adjust min further */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Phones */
+    /* On very small screens, let's try 2 columns for a better fit */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* Ensure items still fit within these 2 columns */
+        gap: 10px;
+        /* Reduce gap slightly on smaller screens */
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* Very small phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(1, 1fr);
+        /* Single column for extremely small screens */
+    }
+}
+
+
+/* Styles for the Harvard Models Section and its components */
+
+/* Ensure the main Harvard section is hidden by default and uses flex for layout */
+main .harvard-models-section {
+    display: none;
+    /* Initially hide this section */
+}
+
+/* Style for the grid of Harvard icons */
+main .harvard-categories {
+    display: grid;
+    /* Changed to CSS Grid for precise column control */
+    /* On larger screens, explicitly create 4 equal columns to fill the space */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    /* Spacing between icon items */
+    justify-items: center;
+    /* Center items horizontally within their grid cells */
+    align-items: start;
+    /* Align items to the top of their grid cells (vertical alignment) */
+}
+
+/* Responsive adjustments for the Harvard categories grid */
+@media (max-width: 992px) {
+
+    /* Tablets and smaller laptops */
+    main .harvard-categories {
+        grid-template-columns: repeat(3, 1fr);
+        /* 3 columns on medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Smaller tablets and large phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns on smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* Still 2 columns for a better fit */
+        gap: 10px;
+        /* Reduce gap slightly on smaller screens */
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* Very small phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(1, 1fr);
+        /* Single column for extremely small screens */
+    }
+}
+
+
+/* Styles for the Harvard Models Section and its components */
+
+/* Ensure the main Harvard section is hidden by default and uses flex for layout */
+main .harvard-models-section {
+    display: none;
+    /* Initially hide this section */
+}
+
+/* Style for the grid of Harvard icons */
+main .harvard-categories {
+    display: grid;
+    /* Changed to CSS Grid for precise column control */
+    /* On larger screens, explicitly create 4 equal columns to fill the space */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    /* Spacing between icon items */
+    justify-items: center;
+    /* Center items horizontally within their grid cells */
+    align-items: start;
+    /* Align items to the top of their grid cells (vertical alignment) */
+    width: 100%;
+    /* Ensure the grid container takes the full width of its parent */
+}
+
+/* Responsive adjustments for the Harvard categories grid */
+@media (max-width: 992px) {
+
+    /* Tablets and smaller laptops */
+    main .harvard-categories {
+        grid-template-columns: repeat(3, 1fr);
+        /* 3 columns on medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Smaller tablets and large phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns on smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* Still 2 columns for a better fit */
+        gap: 10px;
+        /* Reduce gap slightly on smaller screens */
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* Very small phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(1, 1fr);
+        /* Single column for extremely small screens */
+    }
+}
+
+
+/* Styles for the Harvard Models Section and its components */
+
+/* Ensure the main Harvard section is hidden by default and uses flex for layout */
+main .harvard-models-section {
+    display: none;
+    /* Initially hide this section */
+}
+
+/* Style for the grid of Harvard icons */
+main .harvard-categories {
+    display: grid;
+    /* Changed to CSS Grid for precise column control */
+    /* On larger screens, explicitly create 4 equal columns to fill the space */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    /* Spacing between icon items */
+    justify-items: center;
+    /* Center items horizontally within their grid cells */
+    align-items: start;
+    /* Align items to the top of their grid cells (vertical alignment) */
+    width: 100%;
+    /* Ensure the grid container takes the full width of its parent */
+}
+
+/* Responsive adjustments for the Harvard categories grid */
+@media (max-width: 992px) {
+
+    /* Tablets and smaller laptops */
+    main .harvard-categories {
+        grid-template-columns: repeat(3, 1fr);
+        /* 3 columns on medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Smaller tablets and large phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns on smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        /* Still 2 columns for a better fit */
+        gap: 10px;
+        /* Reduce gap slightly on smaller screens */
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* Very small phones */
+    main .harvard-categories {
+        grid-template-columns: repeat(1, 1fr);
+        /* Single column for extremely small screens */
+    }
+}
+
+
+/* Styles for the Harvard Models Section and its components */
+main .harvard-models-section {
+    display: none;
+}
+
+main .harvard-categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    justify-items: center;
+    align-items: start;
+    width: 100%;
+}
+
+@media (max-width: 992px) {
+    main .harvard-categories {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    main .harvard-categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    main .harvard-categories {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+main .harvard-item {
+    width: 100px;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+main .harvard-item:hover {
+    background-color: #e0e0e0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+main .harvard-item.active {
+    border-color: black;
+    background-color: black;
+}
+
+main .harvard-item.active .harvard-label,
+main .harvard-item.active .harvard-number {
+    color: white;
+}
+
+
+main .harvard-item-inner {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #fff;
+    margin-bottom: 5px;
+}
+
+main .harvard-item-inner img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+main .harvard-label {
+    font-size: 0.7em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+    line-height: 1.2;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: normal;
+    hyphens: auto;
+    position: relative;
+    padding-left: 20px;
+    text-align: left;
+    width: 100%;
+}
+
+main .harvard-number {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #000;
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 1.2;
+    margin-right: 0;
+}
+
+main .harvard-model-detail {
+    background-color: #DDDDDD;
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+main .harvard-model-detail .harvard-detail-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+main .harvard-model-detail .harvard-detail-header h4 {
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+main .harvard-model-detail .harvard-detail-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: #fff;
+    flex-shrink: 0;
+}
+
+main .harvard-model-detail .harvard-detail-icon img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+main .harvard-model-detail p {
+    font-size: 0.9em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+main .harvard-model-detail .example-company h4,
+main .harvard-model-detail .reasoning h4 {
+    font-size: 0.85em;
+    color: #777;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+main .harvard-model-detail .example-company strong,
+main .harvard-model-detail .reasoning strong {
+    color: #444;
+}
+
+main .harvard-model-detail h4.headline-text {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-bottom: 30px;
+}

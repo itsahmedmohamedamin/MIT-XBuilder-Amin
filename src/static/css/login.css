@@ -1,0 +1,120 @@
+/* Start Login */
+.login-image {
+    background-image: url('../images/Login-left.png');
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.login-form {
+    max-width: 400px;
+    width: 100%;
+    margin-right: 9rem;
+}
+
+.login-form h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+.login-form .logo {
+    margin-bottom: 2rem;
+    mix-blend-mode: multiply;
+}
+.login-form .form-group {
+    text-align: left;
+    
+}
+.login-form .form-group label {
+    font-size: 14px;
+}
+.login-form .form-group input {
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 2px;
+    box-shadow: none;
+}
+.login-form .form-check {
+    float: right;
+}
+.login-form .form-check input {
+    transform: scale(1.2);
+    margin-top: 7px;
+}
+.login-form .password-group {
+    margin-bottom: 0;
+}
+.login-form .DesignXLogo{
+    float: right;
+    mix-blend-mode: multiply;
+}
+.login-form button {
+    padding: 12px;
+    box-shadow: none;
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
+    border-radius: 2px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 4.5rem;
+}
+
+.login-form button:hover {
+    background-color: #495057;
+    box-shadow: none;
+    border: none;
+}
+
+.login-form .form-check-label {
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.login-form img {
+    max-height: 50px;
+    margin-top: 20px;
+}
+/* Media Queries for Tablets */
+@media (max-width: 1200px){
+    
+    .login-form {
+        margin-right: 0;
+    }
+}
+@media (max-width: 939px){
+    .login-image{
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
+@media (max-width: 768px) {
+    .login-image{
+        display: none;
+    }
+    .login-form {
+        margin-right: 0;
+    }
+
+}
+
+/* Media Queries for Mobile Devices */
+@media (max-width: 576px) {
+    .login-image {
+        display: none;
+    }
+    .login-form {
+        margin-right: 0;
+    }
+}
+.btn.login:hover {
+    color: white;
+}
+.btn.login:focus, .btn.login:active {
+    outline: none;
+    box-shadow: none;
+    /* background-color: black;  */
+    border: none;
+}

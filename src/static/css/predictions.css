@@ -1,0 +1,369 @@
+/* main Layout */
+i {
+    line-height: inherit !important;
+    font-size: 0.8rem;
+    padding-right: 6px;
+}
+
+.skill {
+    width: 160px;
+    height: 160px;
+    position: relative;
+}
+
+.outer {
+    height: 160px;
+    width: 160px;
+    padding: 20px;
+    box-shadow: 6px 6px 10px -1px rgba(0, 0, 0, 0.15),
+        -6px -6px 10px -1px rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+}
+
+.inner {
+    height: 120px;
+    width: 120px;
+    box-shadow: inset 4px 4px 6px -1px rgba(0, 0, 0, 0.2),
+        inset -4px -4px 6px -1px rgba(255, 255, 255, 0.7),
+        -0.5px -0.5px 0px rgba(255, 255, 255, 1),
+        0.5px 0.5px 0px rgba(0, 0, 0, 0.15),
+        0px 12px 10px -10px rgba(0, 0, 0, 0.05);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.number {
+    font-weight: 600;
+    color: #555;
+    font-size: 30px;
+}
+
+circle {
+    fill: none;
+    stroke-width: 20px;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    transform: rotate(-90deg);
+    transform-origin: center;
+    stroke-linecap: round;
+}
+
+#circle1 {
+    stroke: url(#GradientColor1);
+}
+
+#circle2 {
+    stroke: url(#GradientColor2);
+}
+
+#circle3 {
+    stroke: url(#GradientColor3);
+}
+
+#circle4 {
+    stroke: url(#GradientColor4);
+}
+
+#circle5 {
+    stroke: url(#GradientColor5);
+}
+
+svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+@keyframes anim {
+    100% {
+        stroke-dashoffset: 154;
+    }
+}
+
+.score {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    /* padding-top: 1rem; */
+    justify-content: center;
+}
+
+.left .col-4 {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+}
+
+.left .col-4 h3 {
+    font-size: 1.3rem;
+}
+
+.solution .main form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    width: 100%;
+}
+
+.solution .main form textarea {
+    width: 100%;
+    height: 150px;
+    /* Adjust the height as needed */
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+    /* Prevent resizing */
+}
+
+.solution .main form textarea:focus {
+    border-color: #66afe9;
+    box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+}
+
+.solution .main form button {
+    border: none;
+    padding: 5px 25px;
+    color: black;
+    outline: none;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+.solution .main h5 {
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.solution .main .left {
+    box-shadow: 1px 1px 10px 1px #f0f0f0;
+    background: white;
+    padding: 17px 39px 10px 40px;
+    height: 100%;
+}
+
+.solution .main .right .card {
+    position: relative;
+    width: 150px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    border: none;
+}
+
+.solution .main .right .card .percent {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+.solution .main .right .card .percent svg {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    transform: rotate(270deg);
+}
+
+.solution .main .right .card .percent svg circle {
+    width: 100%;
+    height: 100%;
+    fill: transparent;
+    stroke-width: 4;
+    stroke: #191919;
+    transform: translate(5px, 5px);
+}
+
+.solution .main .right .card .percent svg circle:nth-child(2) {
+    stroke: var(--clr);
+    stroke-dasharray: 440;
+    stroke-dashoffset: calc(440 - (440 * var(--num))/100);
+    opacity: 0;
+    animation: fadeIn 1s linear forwards;
+    animation-delay: 1.5s;
+}
+
+.solution .main .right .number {
+    font-size: 15px;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.solution .main .right .dot {
+    position: absolute;
+    inset: 5px;
+    z-index: 10;
+    transform: rotate(calc(3.6deg * var(--num)));
+    animation: animateDot 1.5s linear forwards;
+}
+
+@keyframes animateDot {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(calc(3.6deg * var(--num)));
+    }
+}
+
+.solution .main .right .dot::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--clr);
+    box-shadow: 0 0 10px var(--clr),
+        0 0 30px var(--clr);
+}
+
+.solution .main .right .card .number {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.solution .main .right .card .number h2 {
+    font-size: 2em;
+}
+
+.solution .main .right .form1 .col-2,
+.solution .main .right .form2 .col-2 {
+    font-size: 16px;
+    padding: 0;
+    justify-content: center;
+    display: flex;
+}
+
+.solution .main .right .form1 .headline,
+.solution .main .right .form2 .headline {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Style for the radio buttons */
+input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #000;
+    border-radius: 0;
+    /* Make the corners square */
+    outline: none;
+    cursor: pointer;
+}
+
+input[type="radio"]:checked {
+    background-color: #000;
+    /* Change background color when checked */
+}
+
+.radio-box {
+    width: 20px;
+    height: 20px;
+    border: 1px solid black;
+    background-color: white;
+    display: inline-block;
+    margin-bottom: 13px;
+}
+
+.checked {
+    background-color: black;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.4em;
+}
+
+.hide {
+    display: none !important;
+}
+
+.number {
+    font-size: 15px;
+}
+
+.main-problem-text,
+.features-text {
+    border: 2px solid #6b6b6b;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.features-text {
+    display: block;
+    width: 100%;
+    white-space: normal !important;
+}
+
+.features-text p {
+    display: block;
+    width: 100%;
+    margin: 0 0 10px;
+    word-break: break-word;
+}
+
+.solution-box {
+    display: none;
+    /* Hidden by default */
+    padding: 10px;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 136%;
+    max-width: 167%;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-top: 0;
+}
+
+.solution-item {
+    margin-bottom: 10px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+.solution-item {
+    cursor: pointer;
+}
+
+.left-side {
+    margin-left: -11px !important;
+    margin-right: 11px !important;
+}
+
+.score .number {
+    font-size: 23px;
+    font-weight: bold;
+}

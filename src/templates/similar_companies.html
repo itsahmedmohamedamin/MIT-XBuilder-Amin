@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% block title %}
+  Related Companies
+{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/similar_companies.css') }}" />
+{% endblock %}
+{% block content %}
+  <div class="row">
+    <div class="col-4 left">
+      <h3 id="company_name_returned">Potential Key Competitors</h3>
+      <span>Sourced from an LLM call</span>
+      <div class="row icon mb-5">
+        <div class="container d-flex"></div>
+      </div>
+      <div class="row model">
+        <div class="container" id="competitors-container">
+          <!-- Competitors will be populated here by JavaScript -->
+        </div>
+      </div>
+      <br />
+      <div class="row button">
+        <button onclick="location.href='{{ url_for('models') }}'; return false;" style="margin-right: 10px;">
+          <h5>Company Feature Profile</h5>
+          <i class="fa-solid fa-play"></i>
+        </button>
+      </div>
+    </div>
+    <div class="col-8 gram">
+      <h3>Similar Features</h3>
+      <span>Based on static Crunchbase data of climate tech companies</span>
+      <div class="row">
+        <div class="col-12">
+          <div id="dendrogram"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
+
+{% block scripts %}
+  <!-- Main layout -->
+  <script src="https://d3js.org/d3.v6.min.js"></script>
+  <script>
+    // Pass server variables to JavaScript
+    window.dendroPath = '{{ dendro_path }}'
+    window.jsonPath = '{{ json_path }}'
+  </script>
+  <script src="{{ url_for('static', filename='js/similar_companies.js') }}"></script>
+{% endblock %}

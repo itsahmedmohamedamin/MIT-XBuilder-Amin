@@ -1,0 +1,264 @@
+{% extends "base.html" %}
+{% block title %}Predictions{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/predictions.css') }}">
+{% endblock %}
+{% block content %}
+<div class="row headline">
+    <h3 class="feature-title" style="font-size: 2rem;">Predictions</h3>
+</div>
+<div class="row icon mb-5">
+    <i class="fa-solid fa-house-chimney"></i>
+    <h5 class="industry-sector" style="font-size: 1rem;">Industry Sector</h5>
+</div>
+<div class="row">
+    <div class="col-8 left" style="box-shadow: 1px 1px 10px 1px #f0f0f0;
+    background: white;
+    padding: 20px 10px 10px 10px;">
+        <div class="row">
+            <div class="col-4">
+                <div class="skill tooltip-container" data-score-type="innovativeness">
+                    <div class="outer">
+                        <div class="inner">
+                            <div class="number" id="number1">0%</div>
+                        </div>
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+                        <defs>
+                            <linearGradient id="GradientColor1">
+                                <stop offset="0%" stop-color="green" />
+                                <stop offset="100%" stop-color="red" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="80" cy="80" r="70" stroke="white" stroke-width="20" fill="none" />
+                        <circle id="circle1" cx="80" cy="80" r="70" stroke-width="20" fill="none" stroke-dasharray="440"
+                            stroke-dashoffset="440" />
+                    </svg>
+                    <div class="custom-tooltip" id="tooltip1">Loading explanation...</div>
+                </div>
+                <div class="headline">
+                    <h3 class="text-center mt-3">INNOVATIVENESS <i class="fas fa-info-circle info-icon"
+                            data-score-type="innovativeness"></i></h3>
+                    <p class="text-center">The degree to which a startup introduces novel, creative solutions or
+                        approaches to existing problems or markets</p>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="skill tooltip-container" data-score-type="scalability">
+                    <div class="outer">
+                        <div class="inner">
+                            <div class="number" id="number2">0%</div>
+                        </div>
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+                        <defs>
+                            <linearGradient id="GradientColor2">
+                                <stop offset="0%" stop-color="green" />
+                                <stop offset="100%" stop-color="red" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="80" cy="80" r="70" stroke="white" stroke-width="20" fill="none" />
+                        <circle id="circle2" cx="80" cy="80" r="70" stroke-width="20" fill="none" stroke-dasharray="440"
+                            stroke-dashoffset="440" />
+                    </svg>
+                    <div class="custom-tooltip" id="tooltip2">Loading explanation...</div>
+                </div>
+                <div class="headline">
+                    <h3 class="text-center mt-3">SCALABILITY <i class="fas fa-info-circle info-icon"
+                            data-score-type="scalability"></i></h3>
+                    <p class="text-center">A startup's capacity to efficiently grow and expand its operations, customer
+                        base, and revenue without a proportional increase in costs or resources</p>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="skill tooltip-container" data-score-type="competition_intensity">
+                    <div class="outer">
+                        <div class="inner">
+                            <div class="number" id="number3">0%</div>
+                        </div>
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+                        <defs>
+                            <linearGradient id="GradientColor3">
+                                <stop offset="0%" stop-color="red" />
+                                <stop offset="100%" stop-color="green" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="80" cy="80" r="70" stroke="white" stroke-width="20" fill="none" />
+                        <circle id="circle3" cx="80" cy="80" r="70" stroke-width="20" fill="none" stroke-dasharray="440"
+                            stroke-dashoffset="440" />
+                    </svg>
+                    <div class="custom-tooltip" id="tooltip3">Loading explanation...</div>
+                </div>
+                <div class="headline">
+                    <h3 class="text-center mt-3" style="font-size: 1.2rem;">COMPETITION INTENSITY <i
+                            class="fas fa-info-circle info-icon" data-score-type="competition_intensity"></i></h3>
+                    <p class="text-center">The level of rivalry and challenge a startup faces from established companies
+                        and other new entrants in its target market</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- New Right Side: Circle 4 + Circle 5 stacked -->
+    <div class="col-4 score d-flex flex-column align-items-center">
+        <!-- Circle 4 -->
+        <div class="skill tooltip-container mb-5" data-score-type="success_score_calculated">
+            <div class="outer">
+                <div class="inner">
+                    <div class="number" id="number4">0%</div>
+                </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+                <defs>
+                    <linearGradient id="GradientColor4">
+                        <stop offset="0%" stop-color="green" />
+                        <stop offset="100%" stop-color="red" />
+                    </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" stroke="white" stroke-width="20" fill="none" />
+                <circle id="circle4" cx="80" cy="80" r="70" stroke-width="20" fill="none" stroke-dasharray="440"
+                    stroke-dashoffset="440" />
+            </svg>
+            <div class="custom-tooltip" id="tooltip4">Loading explanation...</div>
+            <h4 class="mt-3 text-center">SUCCESS SCORE <i class="fas fa-info-circle info-icon"
+                    data-score-type="success_score_calculated"></i></h4>
+        </div>
+
+        <!-- Add space between circle 4 and circle 5 -->
+        <div style="height: 30px;"></div>
+
+        <!-- Circle 5 -->
+        <div class="skill tooltip-container mb-4" style="margin-top: 50px;"
+            data-score-type="problem_solution_fit_score">
+            <div class="outer">
+                <div class="inner">
+                    <div class="number" id="number5">0%</div>
+                </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+                <defs>
+                    <linearGradient id="GradientColor5">
+                        <stop offset="0%" stop-color="green" />
+                        <stop offset="100%" stop-color="red" />
+                    </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" stroke="white" stroke-width="20" fill="none" />
+                <circle id="circle5" cx="80" cy="80" r="70" stroke-width="20" fill="none" stroke-dasharray="440"
+                    stroke-dashoffset="440" />
+            </svg>
+            <div class="custom-tooltip" id="tooltip5">Loading explanation...</div>
+            <h4 class="mt-3 text-center">PROBLEM SOLUTION FIT SCORE <i class="fas fa-info-circle info-icon"
+                    data-score-type="problem_solution_fit_score"></i></h4>
+        </div>
+    </div>
+
+
+</div>
+<div class="row solution mt-3 mb-3">
+    <div class="container">
+        <div class="row headline">
+            <h3>Problem Solution Fit</h3>
+        </div>
+        <div class="row main mt-3">
+            <div class="col-6 left">
+                <div class="row main-problem-headline">
+                    <h5>Main Problem</h5>
+                </div>
+                <div class="row main-problem-text">
+                    <!-- Content will be inserted here -->
+                </div><br>
+                <div class="row features-headline">
+                    <h5>Product Features</h5>
+                </div>
+                <div class="row features-text">
+                    <!-- Features will be inserted here -->
+                </div>
+            </div>
+
+            <div class="col-6 right">
+                <div class="row">
+                </div>
+                <div class="row">
+                    <div class="col-8 form2" style="margin-top: 80px; margin-left: 75px;">
+                        <div class="row">
+                            <div class="col-4 left-side">
+                                <h3 class="headline" style="width: 150%;">Solution Design</h3>
+                                <div class="solution-item active" data-box="desirability-box">Desirability</div>
+                                <div class="solution-item" data-box="feasibility-box">Feasibility</div>
+                                <div class="solution-item" data-box="viability-box">Viability</div>
+                                <div class="solution-item" data-box="sustainability-box">Sustainability</div>
+                            </div>
+                            <div class="col-8 checkboxes">
+                                <div class="row">
+                                    <div class="col-4 text-center">
+                                        <h6>Weak</h6>
+                                        <div class="boxes">
+                                            <div class="radio-box"></div>
+                                            <div class="radio-box"></div>
+                                            <div class="radio-box"></div>
+                                            <div class="radio-box"></div>
+                                        </div>
+                                    </div>
+                                    <div class="col-4 text-center">
+                                        <h6>Medium</h6>
+                                        <div class="boxes">
+                                            <div class="radio-box"></div>
+                                            <div class="radio-box"></div>
+                                            <div class="radio-box"></div>
+                                            <div class="radio-box"></div>
+                                        </div>
+                                    </div>
+                                    <div class="col-4 text-center position-relative">
+                                        <h6>Strong</h6>
+                                        <div class="boxes">
+                                            <div class="radio-box"
+                                                style="display: flex; align-items: center; position: relative;">
+                                                <i class="fas fa-info-circle info-icon" data-score-type="desirability"
+                                                    style="margin-left: 30px; margin-top: 5px;"></i>
+                                            </div>
+                                            <div class="radio-box"
+                                                style="display: flex; align-items: center; position: relative;">
+                                                <i class="fas fa-info-circle info-icon" data-score-type="feasibility"
+                                                    style="margin-left: 30px; margin-top: 5px;"></i>
+                                            </div>
+                                            <div class="radio-box"
+                                                style="display: flex; align-items: center; position: relative;">
+                                                <i class="fas fa-info-circle info-icon" data-score-type="viability"
+                                                    style="margin-left: 30px; margin-top: 5px;"></i>
+                                            </div>
+                                            <div class="radio-box"
+                                                style="display: flex; align-items: center; position: relative;">
+                                                <i class="fas fa-info-circle info-icon" data-score-type="sustainability"
+                                                    style="margin-left: 30px; margin-top: 5px;"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Add tooltips containers -->
+                            <div class="tooltip-container" data-score-type="desirability">
+                                <div class="custom-tooltip" id="tooltip-desirability">Loading explanation...</div>
+                            </div>
+                            <div class="tooltip-container" data-score-type="feasibility">
+                                <div class="custom-tooltip" id="tooltip-feasibility">Loading explanation...</div>
+                            </div>
+                            <div class="tooltip-container" data-score-type="viability">
+                                <div class="custom-tooltip" id="tooltip-viability">Loading explanation...</div>
+                            </div>
+                            <div class="tooltip-container" data-score-type="sustainability">
+                                <div class="custom-tooltip" id="tooltip-sustainability">Loading explanation...</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Main layout -->
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/predictions.js') }}"></script>
+{% endblock %}

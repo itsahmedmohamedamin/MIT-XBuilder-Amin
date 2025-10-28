@@ -1,0 +1,230 @@
+/* main */
+main .container .button {
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+main .container .button button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    outline: none;
+    border-radius: 33px;
+}
+
+main .container .button button h5 {
+    margin-bottom: 3px;
+    padding: 5px;
+    font-size: 15px;
+}
+
+main .container .button button i {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 15px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px 7px;
+    text-align: center;
+    height: 100%;
+}
+
+.bg-grey {
+    background-color: #F0F0F0;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: bold;
+    /* margin-bottom: 10px; */
+}
+
+.card-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+}
+
+.card-title h5 {
+    font-size: 17px;
+    margin-bottom: 0px !important;
+}
+
+.card-subtitle {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.card.bg-light-green {
+    background-color: #e0f7df;
+}
+
+.card.bg-light-gray {
+    background-color: #f7f7f7;
+}
+
+#dendrogram {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    font: 10px sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dendrogram path {
+    fill: none;
+    stroke: #555;
+    stroke-opacity: 0.4;
+    stroke-width: 1.5px;
+}
+
+.dendrogram circle {
+    fill: #999;
+    stroke: #555;
+    stroke-width: 1.5px;
+}
+
+.dendrogram text {
+    font: 10px sans-serif;
+}
+
+.gram {
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gram .company {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gram .company .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.gram .company .container .col-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.gram .company .container .col-8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.gram .company .container .content {
+    width: 100%;
+    display: flex;
+    background: #f0f0f0;
+
+}
+
+.gram .company .container .content h4 {
+    line-height: inherit;
+}
+
+.gram .company .container .content .details {
+    padding: 12px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Competitor Cards Styles */
+.competitor-card {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+    user-select: none;
+}
+
+.competitor-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Enhanced styles for clickable cards */
+.competitor-card[style*="cursor: pointer"]:hover {
+    background-color: #e3f2fd;
+    border-color: #2196f3;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(33, 150, 243, 0.2);
+}
+
+.competitor-card[style*="cursor: pointer"]:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 6px rgba(33, 150, 243, 0.3);
+}
+
+.competitor-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 8px;
+}
+
+.competitor-explanation {
+    font-size: 14px;
+    color: #6c757d;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.competitor-url-indicator {
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #e9ecef;
+    opacity: 0.8;
+}
+
+#competitors-container {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+h3 {
+    margin-top: 15px;
+}
+
+#feature-filter {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 0;
+  margin-bottom: 0;
+}

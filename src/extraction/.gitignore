@@ -1,0 +1,13 @@
+config.ini
+*.pyc
+*.jpg
+*.jpeg
+*.png
+pitch_deck_dataset
+__MACOSX/
+*.pdf
+nohup.out
+run_log.out
+common/paths.py
+venv/
+launch.json

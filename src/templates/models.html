@@ -1,0 +1,158 @@
+{% extends 'base.html' %}
+{% block title %}
+  Models
+{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/models.css') }}" />
+{% endblock %}
+{% block content %}
+  <div class="row">
+    <div class="col-5">
+      <div class="row">
+        <div class="container">
+          <h2 id="headline" style="font-weight: 500; margin-bottom: 30px">Models</h2>
+        </div>
+      </div>
+      <div class="archetype information">
+        <h5>Archetype <i class="fas fa-info-circle info-icon" data-score-type="archetype"></i></h5>
+        <div class="content-with-arrow">
+          <h6 id="archetype" class="link" onclick="navigateToBusinessModels('archetype')" title="View Sustainable Archetypes">Loading...</h6>
+        </div>
+      </div>
+      <br />
+      <div class="st-gallen-business-model information">
+        <h5>St.Gallen Business Model <i class="fas fa-info-circle info-icon" data-score-type="st-gallen-business-model"></i></h5>
+        <div class="content-with-arrow">
+          <h6 id="st-gallen-business-model" class="link" onclick="navigateToBusinessModels('st-gallen')" title="View St. Gallen Models">Loading...</h6>
+        </div>
+      </div>
+      <br />
+      <div class="harvard-business-model information">
+        <h5>Harvard Business Model <i class="fas fa-info-circle info-icon" data-score-type="harvard-business-model"></i></h5>
+        <div class="content-with-arrow">
+          <h6 id="harvard-business-model" class="link" onclick="navigateToBusinessModels('harvard')" title="View Harvard Models">Loading...</h6>
+        </div>
+      </div>
+      <br />
+      <div class="revenue information">
+        <h5>Revenue Model <i class="fas fa-info-circle info-icon" data-score-type="revenue-model"></i></h5>
+        <h6 id="revenue-model">Loading...</h6>
+      </div>
+      <br />
+      <div class="sales information">
+        <h5>Sales Model <i class="fas fa-info-circle info-icon" data-score-type="sales-model"></i></h5>
+        <h6 id="sales-model">Loading...</h6>
+      </div>
+      <br />
+      <!--  <div class="sustainable-business-model information">
+        <h5>Sustainable Business Model <i class="fas fa-info-circle info-icon" data-score-type="sustainable-business-model"></i></h5>
+        <h6 id="sustainable-business-model">Loading...</h6>
+      </div>
+      <br />
+       -->
+      <div class="exploreButton">
+        <button onclick="location.href='{{ url_for('predictions') }}'; return false;"><a href="#">Explore More</a></button>
+      </div>
+
+      <!-- Tooltip containers for business models -->
+      <div class="tooltip-container" data-score-type="revenue-model">
+        <div class="custom-tooltip" id="tooltip-revenue-model">Loading explanation...</div>
+      </div>
+      <div class="tooltip-container" data-score-type="sales-model">
+        <div class="custom-tooltip" id="tooltip-sales-model">Loading explanation...</div>
+      </div>
+      <div class="tooltip-container" data-score-type="archetype">
+        <div class="custom-tooltip" id="tooltip-archetype">Loading explanation...</div>
+      </div>
+      <div class="tooltip-container" data-score-type="harvard-business-model">
+        <div class="custom-tooltip" id="tooltip-harvard-business-model">Loading explanation...</div>
+      </div>
+      <div class="tooltip-container" data-score-type="st-gallen-business-model">
+        <div class="custom-tooltip" id="tooltip-st-gallen-business-model">Loading explanation...</div>
+      </div>
+      <div class="tooltip-container" data-score-type="sustainable-business-model">
+        <div class="custom-tooltip" id="tooltip-sustainable-business-model">Loading explanation...</div>
+      </div>
+    </div>
+    <div class="col-7">
+      <div class="row first-row">
+        <div class="container">
+          <div class="row" style="background: #ffffff; border-radius: 5px; box-shadow: 1px 1px 10px 1px #f0f0f0; padding-left: 30px; padding-right: 30px;">
+            <div class="row mt-3">
+              <div class="container">
+                <h4>Archetype Information</h4>
+                <p style="font-size: 15px;">Sustainable business model archetypes represent different strategic approaches organizations can adopt to create economic value while delivering positive social and environmental impact. These archetypes define how companies can redesign their value proposition, creation, and capture mechanisms to address sustainability challenges and stakeholder well-being.</p>
+              </div>
+            </div>
+            <div class="col-4 text-center">
+              <div class="card">
+                <div class="image">
+                  <img src="{{ url_for('static', filename='images/ValueProposition.png') }}" alt="Value Proposition" />
+                </div>
+                <div class="text purble-text">
+                  <p id="value-proposition" class="text-center purble">Loading...</p>
+                </div>
+              </div>
+              <h5>VALUE PROPOSITION</h5>
+            </div>
+            <div class="col-4 text-center">
+              <div class="card">
+                <div class="image">
+                  <img src="{{ url_for('static', filename='images/ValueCreation.png') }}" alt="Value Creation" />
+                </div>
+                <div class="text yellow-text">
+                  <p id="value-creation" class="text-center yellow">Loading...</p>
+                </div>
+              </div>
+              <h5>VALUE CREATION</h5>
+            </div>
+            <div class="col-4 text-center">
+              <div class="card">
+                <div class="image">
+                  <img src="{{ url_for('static', filename='images/ValueCapture.png') }}" alt="Value Capture" />
+                </div>
+                <div class="text green-text">
+                  <p id="value-capture" class="text-center green">Loading...</p>
+                </div>
+              </div>
+              <h5>VALUE CAPTURE</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br />
+      <div class="row" style="background: #ffffff; border-radius: 5px; box-shadow: 1px 1px 10px 1px #f0f0f0; padding-left: 30px; padding-right: 30px;">
+        <div class="row mt-3">
+          <div class="container">
+            <h4>Gartner Hype Cycle</h4>
+            <p style="font-size: 15px;">Gartner Hype Cycles provide a graphic representation of the maturity and adoption of technologies and applications, and how they are potentially relevant to solving real business problems and exploiting new opportunities.</p>
+          </div>
+        </div>
+        <div class="row mt-3 graph">
+          <div class="container">
+            <div class="col-8">
+              <img id="graph-image" src="" alt="Graph" class="img-fluid" />
+            </div>
+            <div class="col-4 text-content">
+              <img id="type-image" src="" alt="Trigger" class="img-fluid" />
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <h4 id="type" style="font-size: 16px; margin: 0;">Loading...</h4>
+                <i class="fas fa-info-circle info-icon" data-score-type="hype-cycle"></i>
+              </div>
+              <h6 id="description" style="font-size: 12px;">Loading...</h6>
+
+              <div class="tooltip-container" data-score-type="hype-cycle">
+                <div class="custom-tooltip" id="tooltip-hype-cycle">Loading explanation...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/models.js') }}"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@latest/dist/js/splide.min.js"></script>
+{% endblock %}

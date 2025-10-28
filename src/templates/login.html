@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Builder Login</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row vh-100">
+            <div class="col-md-6 login-image"></div>
+            <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <div class="login-form text-center">
+                    <h1 class="mb-4"><img src="{{ url_for('static', filename='images/logo.png') }}" alt="SustainX Logo"
+                            class="logo"></h1>
+                    <form>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+                        <div class="form-group password-group">
+                            <label for="password">Password</label>
+                            <input type="password" class="form-control" id="password">
+                        </div>
+                        <div class="form-check mb-3">
+                            <input type="checkbox" class="form-check-input" id="savePassword">
+                            <label class="form-check-label" for="savePassword">Save Password</label>
+                        </div>
+                        <button type="submit" class="btn btn-block login"
+                            onclick="window.location.href='/home'; return false;">Log In</button>
+                    </form>
+                    <!-- <div class="mt-5">
+                        <img src="{{ url_for('static', filename='images/MIT-DesignX-Logo.png') }}" alt="MIT Design X" class="DesignXLogo">
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

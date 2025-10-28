@@ -1,0 +1,152 @@
+<!-- templates/company_details.html -->
+{% extends 'base.html' %}
+{% block title %}
+  Company Details
+{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/company_details.css') }}" />
+{% endblock %}
+{% block content %}
+  <div class="row Headline mb-4">
+    <h1 style="font-weight: bold;">Company Details</h1>
+  </div>
+  <div class="row main-content">
+    <div class="col-6 left-content">
+      <div class="row main-content-headline mb-3" style="display: flex; align-items: center;">
+        <img src="{{ url_for('static', filename='images/CF.png') }}" alt="" />
+        <h4>Company Name</h4>
+      </div>
+      <div class="row main-content-companyURL mb-3">
+        <div class="col-12">
+          <h4>Company URL</h4>
+        </div>
+        <div class="col-12">
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="row main-content-solution mb-3">
+        <div class="col-12">
+          <h4>Solution</h4>
+        </div>
+        <div class="col-12">
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="row main-content-info-location mb-3">
+        <div class="col-12 location">
+          <h4>Company Location</h4>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="row main-content-industry-focus mb-3">
+        <div class="col-12">
+          <h4>Industry Focus</h4>
+        </div>
+        <div class="col-12">
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="row main-content-founded-year mb-3">
+        <div class="col-12">
+          <h4>Founding Year</h4>
+        </div>
+        <div class="col-12">
+          <input type="number" class="form-control" />
+        </div>
+      </div>
+      <div class="row main-content-size-status mb-3">
+        <div class="col-6 size">
+          <h4>Team Size</h4>
+          <input type="number" class="form-control" />
+        </div>
+        <div class="col-6 investment-status">
+          <h4>Investment Status</h4>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="row" style="padding-right: 15px;justify-content: flex-end;">
+        <button>Save</button>
+      </div>
+    </div>
+    <div class="col-6">
+      <div class="upper mb-5 container">
+        <div class="row headline">
+          <div class="col-12">
+            <h4>Business Model Documents</h4>
+          </div>
+        </div>
+        <div class="row mb-4 PD mt-3">
+          <div class="col-3">
+            <img src="{{ url_for('static', filename='images/document.png') }}" alt="" />
+          </div>
+          <div class="col-6">
+            <p class="filename">Pitch Deck</p>
+          </div>
+          <div class="col-3">
+            <a href="#">View</a>
+          </div>
+        </div>
+
+        <div class="row mb-4 BMC mt-3">
+          <div class="col-3">
+            <img src="{{ url_for('static', filename='images/document.png') }}" alt="" />
+          </div>
+          <div class="col-6">
+            <p class="filename">Business Model Canvas</p>
+          </div>
+          <div class="col-3">
+            <a href="#">View</a>
+          </div>
+        </div>
+      </div>
+      <div class="lower container">
+        <div class="row headline">
+          <div class="col-12">
+            <h4>X Builder AI Assistant</h4>
+          </div>
+        </div>
+        <div class="row mb-4 BM">
+          <div class="col-3">
+            <img src="{{ url_for('static', filename='images/BM.png') }}" alt="" />
+          </div>
+          <div class="col-6">
+            <p class="filename">Business Model</p>
+          </div>
+          <div class="col-3">
+            <a href="#">View/Edit</a>
+          </div>
+        </div>
+        <div class="row mb-4 A">
+          <div class="col-3">
+            <img src="{{ url_for('static', filename='images/A.png') }}" alt="" />
+          </div>
+          <div class="col-6">
+            <p class="filename">Archetypes</p>
+          </div>
+          <div class="col-3">
+            <a href="#">View/Edit</a>
+          </div>
+        </div>
+        <div class="row mb-4 CF">
+          <div class="col-3">
+            <img src="{{ url_for('static', filename='images/CF.png') }}" alt="" />
+          </div>
+          <div class="col-6">
+            <p class="filename">Company Feature</p>
+          </div>
+          <div class="col-3">
+            <a href="#">View/Edit</a>
+          </div>
+        </div>
+        <div class="row button">
+          <div class="col-12">
+            <a href="{{ url_for('similar_companies') }}"><button>Go to X Builder Assistant</button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/company_details.js') }}"></script>
+{% endblock %}

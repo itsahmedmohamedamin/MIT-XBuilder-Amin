@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block title %}
+  Home
+{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}" />
+{% endblock %}
+{% block content %}
+  <div class="container pt-4">
+    <h2 class="form-title">Sustainable Business Model Assistant</h2>
+    <form class="sustainable-form" action="{{ url_for('upload_file') }}" method="post" enctype="multipart/form-data" onsubmit="return validateForm()">
+      <div class="row align-items-stretch mb-3">
+        <div class="col-md-5">
+          <div class="form-group pitch-deck h-100">
+            <div class="box d-flex flex-column justify-content-center align-items-center">
+              <h3 class="text-center">Pitch Deck</h3>
+              <input type="file" name="file" id="fileInput" class="d-none" accept=".pdf,.doc,.docx,.ppt,.pptx" />
+              <button type="button" class="btn btn-upload btn-primary my-2" onclick="document.getElementById('fileInput').click();">Upload</button>
+              <div class="file-name text-center" id="fileName"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-2 d-flex align-items-center justify-content-center">
+          <span class="or-separator-text">OR</span>
+        </div>
+        <div class="col-md-5">
+          <div class="form-group url-box h-100">
+            <div class="box d-flex flex-column justify-content-center align-items-center">
+              <h3 class="text-center">URL</h3>
+              <input type="text" name="url" class="form-control url-input my-2" placeholder="Input URL" style="width: 80%;" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-12 d-flex justify-content-center">
+          <button type="submit" class="btn btn-primary btn-run-analysis position-relative">
+            <span class="button-text">Run Analysis</span>
+            <span class="spinner-border spinner-border-sm button-loader" role="status" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="modal fade" id="choiceModal" tabindex="-1" role="dialog" aria-labelledby="choiceModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="choiceModalLabel">Input Selection Required</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">You have provided both a Pitch Deck and a URL. Please choose which one to process.</div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" id="chooseFileBtnModal">Use Pitch Deck</button>
+          <button type="button" class="btn btn-primary" id="chooseUrlBtnModal">Use URL</button>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}
